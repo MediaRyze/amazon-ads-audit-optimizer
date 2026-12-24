@@ -16,6 +16,10 @@ This plugin is independent of Amazon. Amazon does not make, sponsor or endorse i
 
 New to this? Begin with the target ACOS. The checkup and the bid review say more when they know it.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Audit my Amazon ads and show what to fix first."

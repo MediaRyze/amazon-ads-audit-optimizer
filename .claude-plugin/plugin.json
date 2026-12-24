@@ -1,0 +1,27 @@
+{
+  "name": "amazon-ads-audit-optimizer",
+  "displayName": "Amazon Ads Audit & Optimizer - GetRyze",
+  "version": "1.0.0",
+  "description": "Amazon Ads audit and analysis for Sponsored Products, Sponsored Brands and display ads (Sponsored Display). Reviews Amazon Ads search terms, bids, ACOS and TACOS, and shows where Amazon Ads spend brought no orders. Prepares a ranked Amazon Ads fix list, target ACOS math, a campaign structure and a listing check. Works with Amazon Ads data from an MCP connector that you choose, or with Amazon Ads reports you export. Adding keywords, changing bids and creating campaigns need your approval.",
+  "author": {
+    "name": "MediaRyze",
+    "url": "https://github.com/MediaRyze"
+  },
+  "homepage": "https://github.com/MediaRyze/amazon-ads-audit-optimizer",
+  "repository": "https://github.com/MediaRyze/amazon-ads-audit-optimizer",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/amazon-ads-audit-optimizer/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/amazon-ads-audit-optimizer/issues",
+  "documentationUrl": "https://github.com/MediaRyze/amazon-ads-audit-optimizer#readme",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "amazon-ads",
+    "amazon-ppc",
+    "acos",
+    "search-terms",
+    "negative-keywords",
+    "bid-management",
+    "sponsored-products"
+  ],
+  "skills": "./skills"
+}
